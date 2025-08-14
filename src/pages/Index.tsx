@@ -99,7 +99,7 @@ const Index = () => {
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "Person",
-    name: "Steven Gwillim",
+    name: "Jenis Karl",
     jobTitle: "Blockchain & Full-Stack Developer",
     url: "/",
     description: "Seasoned full‑stack developer specializing in blockchain and scalable applications.",
@@ -124,7 +124,7 @@ const Index = () => {
       <header className="sticky top-0 z-20 backdrop-blur border-b border-border/50 glass-panel">
         <div className="container mx-auto py-4 flex items-center justify-between">
           <a href="#home" className="text-4xl font-semibold story-link">
-            Steven Gwillim
+            Jenis Karl
           </a>
           <nav className="flex items-center gap-6 text-sm">
             <a href="#about" className="story-link">About</a>
@@ -158,7 +158,7 @@ const Index = () => {
             <div className="relative">
               <img
                 src={portrait}
-                alt="Portrait of Steven Gwillim, blockchain & full‑stack developer"
+                alt="Portrait of Jenis Karl, blockchain & full‑stack developer"
                 className="h-60 w-60 md:h-80 md:w-80 rounded-full object-cover card-elevated shadow-glow"
                 loading="lazy"
               />
@@ -256,7 +256,7 @@ const Index = () => {
       </main>
 
       <footer className="container mx-auto py-8 text-sm text-muted-foreground">
-        © {new Date().getFullYear()} Steven Gwillim · All rights reserved
+        © {new Date().getFullYear()} Jenis Karl · All rights reserved
       </footer>
     </div>
   );
